@@ -276,7 +276,7 @@
       (:prefix-map ("a" . "AI")
        :desc "Open agent shell"          "a" #'agent-shell
        :desc "New agent shell"           "A" #'agent-shell-new-shell
-       :desc "OpenCode agent shell"      "o" #'agent-shell-opencode-start-agent
+       :desc "OpenCode agent shell"      "o" #'my/agent-shell-opencode
        :desc "gptel chat"                "c" #'gptel
        (:prefix-map ("g" . "gptel")
         :desc "Open chat"                "g" #'gptel
